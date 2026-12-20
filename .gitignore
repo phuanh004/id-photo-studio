@@ -1,0 +1,26 @@
+# Photos and outputs never live in this repo
+work/
+out/
+output/
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.heif
+*.psd
+*.psb
+*.tif
+*.tiff
+*.cr2
+*.cr3
+*.nef
+*.arw
+*.dng
+*.webp
+# Local privacy denylist (your own names, emails, handles)
+.privacy-denylist
+# Build and cache
+scripts/vision/bin/
+__pycache__/
+*.pyc
+.DS_Store

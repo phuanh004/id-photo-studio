@@ -1,0 +1,10 @@
+{
+  "_doc": "Print sizes at 600 ppi. head = crown-to-chin share of the photo height; top = space above the crown as a share of the height. Values are starting points, not official specifications: check the issuing authority's current rules before printing.",
+  "presets": {
+    "4x6cm": {"w_mm": 40, "h_mm": 60, "head": 0.50, "top": 0.12},
+    "3x4cm": {"w_mm": 30, "h_mm": 40, "head": 0.55, "top": 0.10},
+    "35x45mm": {"w_mm": 35, "h_mm": 45, "head": 0.72, "top": 0.08},
+    "2x2in": {"w_mm": 50.8, "h_mm": 50.8, "head": 0.58, "top": 0.10},
+    "33x48mm": {"w_mm": 33, "h_mm": 48, "head": 0.66, "top": 0.08}
+  }
+}
